@@ -235,7 +235,7 @@
                 />
 
             <Button
-                android:id="@+id/btn."
+                android:id="@+id/btnDot"
                 style="@style/CalculatorButton"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
@@ -244,7 +244,7 @@
 
                 />
             <Button
-                android:id="@+id/btnEqual"
+                android:id="@+id/btnEqualTo"
                 style="@style/CalculatorButton"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
